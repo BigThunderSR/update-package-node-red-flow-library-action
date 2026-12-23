@@ -37,7 +37,7 @@ jobs:
       - uses: actions/checkout@v1
       - uses: actions/setup-node@v1
         with:
-          node-version: 22.x
+          node-version: 24.x
       - run: npm install
       - run: npm test
       - id: publish
